@@ -1,6 +1,16 @@
 # SLOT CHAIN
 
-차량 도착 예정 시간(ETA)과 시설 이용 가능 시간을 연결해 **예약 조정 · 대안 장소 추천 · 목적지 변경**을 지원하는 Pleos Connect(Android Automotive) 차량용 예약 앱입니다.
+**도착 시각으로 식당 예약표 전체를 최적화하는 차량 앱**
+
+차가 막혀 늦는 손님이 생기면, 같은 식당에 잡힌 예약들의 시간 배치를 다시 계산합니다. 빈 자리로 옮기기, 두 팀 맞바꾸기, 여러 팀이 차례로 자리를 넘기는 순환 교환까지 모두 따져 보고 모두에게 이득인 배치를 고릅니다. 고른 배치에 손님들이 동의하면 예약과 내비 목적지가 함께 바뀝니다.
+
+현대자동차그룹 차량용 앱 개발 공모전 출품작이고, Pleos Connect 에뮬레이터에서 실제로 동작합니다.
+
+<img src="docs/demo.gif" width="720" alt="SLOT CHAIN 시연">
+
+[포트폴리오에서 보기](https://leetin234.github.io/portfolio/#slot) / [APK 받기](https://github.com/leetin234/slot-chain/releases/latest)
+
+## 화면
 
 | 출발 전 설정 | 장면 A · 지각 예상 | 장면 A · 순환 교환 동의 | 장면 A · 확정 |
 |---|---|---|---|
